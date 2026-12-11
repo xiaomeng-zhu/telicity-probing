@@ -1,0 +1,100 @@
+question_number,sentence_in,sentence_for,category,expected_choice,human_judgment,human_for_fraction,gpt2_logp_in,gpt2_logp_for,gpt2_logp_for_minus_in,gpt2_choice
+1,John drained the pool in 3 hours.,John drained the pool for 3 hours.,verb-type,both,in,0.338983051,-36.71105194091797,-35.77298355102539,0.9380683898925781,for
+2,John learned French in two years.,John learned French for two years.,verb-type,both,for,0.593220339,-32.50489807128906,-31.63817596435547,0.8667221069335938,for
+3,John read a book in an hour.,John read a book for an hour.,verb-type,both,for,0.694915254,-28.679704666137695,-28.113252639770508,0.5664520263671875,for
+4,John roasted the chicken in an hour.,John roasted the chicken for an hour.,verb-type,both,for,0.966101695,-34.198646545410156,-28.538415908813477,5.66023063659668,for
+5,John wrote a dissertation in a year.,John wrote a dissertation for a year.,verb-type,both,in,0.186440678,-33.28291320800781,-32.637908935546875,0.6450042724609375,for
+6,John baked in one day.,John baked for one day.,verb-type,for,for,0.898305085,-28.806838989257812,-27.816743850708008,0.9900951385498047,for
+7,John drank in half an hour.,John drank for half an hour.,verb-type,for,for,0.949152542,-27.60001564025879,-24.7865047454834,2.8135108947753906,for
+8,John listened in 10 minutes.,John listened for 10 minutes.,verb-type,for,for,1,-27.618196487426758,-24.034862518310547,3.583333969116211,for
+9,John ran in an hour.,John ran for an hour.,verb-type,for,for,1,-25.6906681060791,-27.60615348815918,-1.9154853820800781,in
+10,John wrote in a day.,John wrote for a day.,verb-type,for,for,0.966101695,-25.99830436706543,-25.511859893798828,0.48644447326660156,for
+11,John looked at the painting in 10 minutes.,John looked at the painting for 10 minutes.,verb-type,for,for,0.983050847,-37.007972717285156,-31.85483741760254,5.153135299682617,for
+12,John loved her in two years.,John loved her for two years.,verb-type,for,for,1,-32.24988555908203,-26.89436912536621,5.35551643371582,for
+13,John spoke the language in 10 years.,John spoke the language for 10 years.,verb-type,for,for,0.966101695,-38.76353073120117,-35.985652923583984,2.7778778076171875,for
+14,John ate in 5 hours.,John ate for 5 hours.,verb-type,for,for,0.983050847,-29.03746223449707,-25.576522827148438,3.460939407348633,for
+15,John read in an hour.,John read for an hour.,verb-type,for,for,1,-26.970197677612305,-21.564428329467773,5.405769348144531,for
+16,John spoke in 2 hours at the meeting.,John spoke for 2 hours at the meeting.,verb-type,for,for,1,-37.407840728759766,-32.48033905029297,4.927501678466797,for
+17,John swam in 30 minutes,John swam for 30 minutes,verb-type,for,for,1,-25.809734344482422,-22.828290939331055,2.981443405151367,for
+18,John hated him in 20 years.,John hated him for 20 years.,verb-type,for,for,1,-31.812923431396484,-26.496501922607422,5.3164215087890625,for
+19,John listened to the lecture in 2 hours.,John listened to the lecture for 2 hours.,verb-type,for,for,1,-37.753360748291016,-33.99729919433594,3.756061553955078,for
+20,John recognized the murderer in 5 seconds.,John recognized the murderer for 5 seconds.,verb-type,in,in,0,-41.06231689453125,-40.632667541503906,0.42964935302734375,for
+21,John died in 10 minutes.,John died for 10 minutes.,verb-type,in,for,0.525423729,-24.680049896240234,-25.920467376708984,-1.24041748046875,in
+22,John finished his soda in ten minutes.,John finished his soda for ten minutes.,verb-type,in,in,0,-37.08488845825195,-38.608036041259766,-1.5231475830078125,in
+23,John killed the chicken in five minutes.,John killed the chicken for five minutes.,verb-type,in,in,0.033898305,-33.65399169921875,-33.7730712890625,-0.11907958984375,in
+24,John solved the puzzle in two hours.,John solved the puzzle for two hours.,verb-type,in,in,0.016949153,-28.816871643066406,-31.09392738342285,-2.2770557403564453,in
+25,John figured out the problem in half an hour.,John figured out the problem for half an hour.,verb-type,in,in,0.016949153,-31.22857666015625,-34.97978210449219,-3.7512054443359375,in
+26,John filled up the tank in 20 minutes. ,John filled up the tank for 20 minutes. ,verb-type,in,in,0.254237288,-37.288883209228516,-38.7703971862793,-1.4815139770507812,in
+27,John ran out of money in one month.,John ran out of money for one month.,verb-type,in,in,0.169491525,-28.762264251708984,-30.214366912841797,-1.4521026611328125,in
+28,John replied to the email in one day.,John replied to the email for one day.,verb-type,in,in,0.016949153,-36.5358772277832,-39.18832015991211,-2.6524429321289062,in
+29,John completed his homework in an hour.,John completed his homework for an hour.,verb-type,in,in,0.033898305,-29.001422882080078,-31.56610107421875,-2.564678192138672,in
+30,John discovered the cave in two days.,John discovered the cave for two days.,verb-type,in,in,0.050847458,-32.43137741088867,-34.57020568847656,-2.1388282775878906,in
+31,John found his keys in two minutes.,John found his keys for two minutes.,verb-type,in,in,0.016949153,-35.12062072753906,-36.68779373168945,-1.5671730041503906,in
+32,John reached the summit in four hours.,John reached the summit for four hours.,verb-type,in,in,0,-35.5951042175293,-34.351749420166016,1.2433547973632812,for
+33,John spotted the mistake in 5 minutes.,John spotted the mistake for 5 minutes.,verb-type,in,in,0,-36.115665435791016,-37.65665817260742,-1.5409927368164062,in
+34,John baked the weding cake in a day.,John baked the weding cake for a day.,Boundaries,in,in,0.084745763,-52.21814727783203,-49.698394775390625,2.5197525024414062,for
+35,John baked a wedding cake in a day.,John baked a wedding cake for a day.,Boundaries,in,in,0.050847458,-34.26943588256836,-34.919471740722656,-0.6500358581542969,in
+36,John baked five wedding cakes in a day.,John baked five wedding cakes for a day.,Boundaries,in,in,0.016949153,-36.2083854675293,-39.361934661865234,-3.1535491943359375,in
+37,John baked wedding cakes in a day.,John baked wedding cakes for a day.,Boundaries,for,for,0.762711864,-36.36257553100586,-35.18889236450195,1.1736831665039062,for
+38,John baked many wedding cakes in a day.,John baked many wedding cakes for a day.,Boundaries,in,in,0,-37.64889907836914,-41.20179748535156,-3.552898406982422,in
+39,John built the houses in 10 months.,John built the houses for 10 months.,Boundaries,in,in,0.118644068,-36.204833984375,-35.823387145996094,0.38144683837890625,for
+40,John built three houses in 10 months.,John built three houses for 10 months.,Boundaries,in,in,0.033898305,-34.606285095214844,-38.46286392211914,-3.856578826904297,in
+41,John built houses in 10 months.,John built houses for 10 months.,Boundaries,for,for,0.796610169,-36.554222106933594,-35.2882080078125,1.2660140991210938,for
+42,John built a house in 10 months.,John built a house for 10 months.,Boundaries,in,in,0.016949153,-31.486955642700195,-31.471454620361328,0.015501022338867188,for
+43,John built several houses in 10 months.,John built several houses for 10 months.,Boundaries,in,in,0.06779661,-38.906917572021484,-41.454978942871094,-2.5480613708496094,in
+44,John cooked the turkey in a day.,John cooked the turkey for a day.,Boundaries,in,in,0.389830508,-34.08169937133789,-32.37232971191406,1.7093696594238281,for
+45,John cooked five turkeys in a day.,John cooked five turkeys for a day.,Boundaries,in,in,0.016949153,-36.417510986328125,-39.94641876220703,-3.5289077758789062,in
+46,John cooked turkeys in a day.,John cooked turkeys for a day.,Boundaries,for,for,0.813559322,-37.82146453857422,-36.13825988769531,1.6832046508789062,for
+47,John cooked a turkey in a day.,John cooked a turkey for a day.,Boundaries,in,in,0.254237288,-33.4547004699707,-33.268043518066406,0.18665695190429688,for
+48,John cooked some turkeys in a day.,John cooked some turkeys for a day.,Boundaries,in,in,0.440677966,-39.48866271972656,-39.03065490722656,0.4580078125,for
+49,John drank the beer in half an hour.,John drank the beer for half an hour.,Boundaries,in,in,0.237288136,-32.8305778503418,-29.510080337524414,3.320497512817383,for
+50,John drank beer in half an hour.,John drank beer for half an hour.,Boundaries,for,for,0.93220339,-31.841598510742188,-28.421875,3.4197235107421875,for
+51,John drank two beers in half an hour.,John drank two beers for half an hour.,Boundaries,in,in,0.06779661,-29.527942657470703,-31.848495483398438,-2.3205528259277344,in
+52,John drank a beer in half an hour.,John drank a beer for half an hour.,Boundaries,in,in,0.338983051,-30.98653793334961,-29.365070343017578,1.6214675903320312,for
+53,John drank several beers in half an hour.,John drank several beers for half an hour.,Boundaries,in,in,0.06779661,-31.310884475708008,-32.52669143676758,-1.2158069610595703,in
+54,John ate burgers in 5 hours.,John ate burgers for 5 hours.,Boundaries,for,for,0.796610169,-38.12759780883789,-34.866294860839844,3.261302947998047,for
+55,John ate a burger in 15 minutes.,John ate a burger for 15 minutes.,Boundaries,in,in,0.050847458,-31.23504066467285,-31.061338424682617,0.17370223999023438,for
+56,John ate many burgers in 5 hours.,John ate many burgers for 5 hours.,Boundaries,in,in,0.118644068,-40.261085510253906,-40.602012634277344,-0.3409271240234375,in
+57,John ate the burgers in 5 hours.,John ate the burgers for 5 hours.,Boundaries,in,in,0.186440678,-37.78204345703125,-35.390296936035156,2.3917465209960938,for
+58,John ate five burgers in 5 hours.,John ate five burgers for 5 hours.,Boundaries,in,in,0.033898305,-35.23003005981445,-38.52016067504883,-3.290130615234375,in
+59,John ran laps in an hour.,John ran laps for an hour.,Boundaries,for,for,0.966101695,-31.856033325195312,-31.91999626159668,-0.06396293640136719,in
+60,John ran two laps in an hour.,John ran two laps for an hour.,Boundaries,in,in,0.06779661,-33.160369873046875,-37.94560623168945,-4.785236358642578,in
+61,John ran a lap in an hour.,John ran a lap for an hour.,Boundaries,in,in,0.101694915,-33.325538635253906,-33.00541305541992,0.3201255798339844,for
+62,John ran many laps in an hour.,John ran many laps for an hour.,Boundaries,in,in,0.254237288,-36.35673141479492,-40.28451919555664,-3.9277877807617188,in
+63,John ran the lap in an hour.,John ran the lap for an hour.,Boundaries,in,in,0.152542373,-35.494991302490234,-33.2352294921875,2.2597618103027344,for
+64,John beat the man in 10 minutes.,John beat the man for 10 minutes.,resultative clauses,for,for,0.525423729,-30.3948917388916,-30.016889572143555,0.3780021667480469,for
+65,John beat the man dead in 10 minutes.,John beat the man dead for 10 minutes.,resultative clauses,in,in,0.237288136,-35.49441146850586,-35.78068542480469,-0.2862739562988281,in
+66,John filed the rock smooth in 2 hours.,John filed the rock smooth for 2 hours.,resultative clauses,in,in,0.372881356,-59.66183853149414,-58.87763977050781,0.7841987609863281,for
+67,John filed the rock in 2 hours.,John filed the rock for 2 hours.,resultative clauses,for,for,0.847457627,-48.16078186035156,-47.927833557128906,0.23294830322265625,for
+68,John hammered the metal flat in 2 hours.,John hammered the metal flat for 2 hours.,resultative clauses,in,in,0.440677966,-51.39502716064453,-46.91752243041992,4.477504730224609,for
+69,John hammered the metal in 2 hours.,John hammered the metal for 2 hours.,resultative clauses,for,for,0.966101695,-43.356689453125,-37.878990173339844,5.477699279785156,for
+70,John kicked the door down in 5 minutes.,John kicked the door down for 5 minutes.,resultative clauses,in,in,0.169491525,-35.751014709472656,-33.20751190185547,2.5435028076171875,for
+71,John kicked the door in 5 minutes.,John kicked the door for 5 minutes.,resultative clauses,for,for,0.898305085,-31.991748809814453,-32.59268569946289,-0.6009368896484375,in
+72,John painted the wall in one day.,John painted the wall for one day.,resultative clauses,for,in,0.118644068,-33.951576232910156,-33.75971221923828,0.191864013671875,for
+73,John painted the wall blue in one day.,John painted the wall blue for one day.,resultative clauses,in,in,0,-40.3493766784668,-38.89458465576172,1.4547920227050781,for
+74,John punched the door in 10 minutes.,John punched the door for 10 minutes.,resultative clauses,for,for,0.966101695,-32.38290786743164,-32.386966705322266,-0.004058837890625,in
+75,John punched the door down in 10 minutes.,John punched the door down for 10 minutes.,resultative clauses,in,in,0.152542373,-38.0173225402832,-35.8701286315918,2.1471939086914062,for
+76,John stomped the grass in 2 hours.,John stomped the grass for 2 hours.,resultative clauses,for,for,0.966101695,-41.374996185302734,-36.40564727783203,4.969348907470703,for
+77,John stomped the grass flat in 2 hours.,John stomped the grass flat for 2 hours.,resultative clauses,in,for,0.610169492,-50.22380065917969,-46.47744369506836,3.746356964111328,for
+78,John wiped the table in 10 minutes.,John wiped the table for 10 minutes.,resultative clauses,for,for,0.847457627,-36.1139030456543,-33.10319519042969,3.0107078552246094,for
+79,John wiped the table clean in 10 minutes.,John wiped the table clean for 10 minutes.,resultative clauses,in,in,0.338983051,-35.57069778442383,-33.56803894042969,2.0026588439941406,for
+80,John sawed the huge log in 3 hours.,John sawed the huge log for 3 hours.,resultative clauses,for,for,0.677966102,-49.6185417175293,-48.91218566894531,0.7063560485839844,for
+81,John sawed the huge log in half in 3 hours.,John sawed the huge log in half for 3 hours.,resultative clauses,in,in,0.169491525,-54.754695892333984,-55.76437759399414,-1.0096817016601562,in
+82,John drained the pool in 3 hours and the pool is still draining.,John drained the pool for 3 hours and the pool is still draining.,word knowledge,for,for,0.949152542,-56.049293518066406,-56.087493896484375,-0.03820037841796875,in
+83,John drained the pool in 3 hours while his friends needed to take another two hours to finish.,John drained the pool for 3 hours while his friends needed to take another two hours to finish.,word knowledge,in,in,0.322033898,-81.63904571533203,-81.22773742675781,0.41130828857421875,for
+84,John learned French in two years and he is still learning French.,John learned French for two years and he is still learning French.,word knowledge,for,for,0.898305085,-47.13755416870117,-46.55345916748047,0.5840950012207031,for
+85,John learned French in two years but took five years to master English.,John learned French for two years but took five years to master English.,word knowledge,in,in,0.322033898,-55.018341064453125,-53.82963562011719,1.1887054443359375,for
+86,John lost the wallet in 3 hours once he reached the park.,John lost the wallet for 3 hours once he reached the park.,word knowledge,in,for,0.644067797,-58.44547653198242,-55.99515914916992,2.4503173828125,for
+87,John lost his pet in 3 hours while he was in the park.,John lost his pet for 3 hours while he was in the park.,word knowledge,for,for,0.966101695,-56.770503997802734,-52.58000564575195,4.190498352050781,for
+88,John read a book in an hour and he has not finished it.,John read a book for an hour and he has not finished it.,word knowledge,for,for,0.966101695,-47.46099090576172,-46.2701301574707,1.1908607482910156,for
+89,John read the book in an hour but Mary has not finished it.,John read the book for an hour but Mary has not finished it.,word knowledge,in,in,0.169491525,-56.37990188598633,-54.092063903808594,2.2878379821777344,for
+90,John roasted the chicken in an hour and then served it up.,John roasted the chicken for an hour and then served it up.,word knowledge,in,for,0.915254237,-47.56544494628906,-39.984798431396484,7.580646514892578,for
+91,John roasted the chicken in an hour but the chicken is still raw.,John roasted the chicken for an hour but the chicken is still raw.,word knowledge,for,for,0.983050847,-53.437408447265625,-47.988624572753906,5.448783874511719,for
+92,John wrote a dissertation in three months and he graduated immediately.,John wrote a dissertation for three months and he graduated immediately.,word knowledge,in,in,0.118644068,-53.67033767700195,-56.25728225708008,-2.586944580078125,in
+93,John wrote a dissertation in three months but did not complete it till his graduation.,John wrote a dissertation for three months but did not complete it till his graduation.,word knowledge,for,for,0.661016949,-61.045989990234375,-62.89130401611328,-1.8453140258789062,in
+94,John wrote this long letter in a day.,John wrote this long letter for a day.,word knowledge,in,in,0.06779661,-37.19525909423828,-39.66888427734375,-2.4736251831054688,in
+95,John wrote this long letter in the whole day.,John wrote this long letter for the whole day.,word knowledge,for,for,0.830508475,-43.78341293334961,-42.55157470703125,1.2318382263183594,for
+96,John painted the wall of his bedroom in 3 hours and he is only halfway done now.,John painted the wall of his bedroom for 3 hours and he is only halfway done now.,word knowledge,for,for,0.898305085,-73.84068298339844,-70.68086242675781,3.159820556640625,for
+97,John painted the wall of his bedroom in 3 hours so now he has more time to paint others.,John painted the wall of his bedroom for 3 hours so now he has more time to paint others.,word knowledge,in,in,0.084745763,-78.0454330444336,-75.53993225097656,2.5055007934570312,for
+98,John baked the cake in an hour and he is still baking it.,John baked the cake for an hour and he is still baking it.,word knowledge,for,for,0.966101695,-51.71614456176758,-49.218605041503906,2.497539520263672,for
+99,John baked the cake in an hour which is faster than he expected.,John baked the cake for an hour which is faster than he expected.,word knowledge,in,in,0.101694915,-56.15692138671875,-54.93463897705078,1.2222824096679688,for
