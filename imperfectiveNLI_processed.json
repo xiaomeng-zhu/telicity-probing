@@ -1,0 +1,2002 @@
+[
+  {
+    "id":"C_001",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"build",
+    "premise":"The carpenter was building a gazebo.",
+    "hypothesis":"The carpenter built a gazebo.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_002",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"paint",
+    "premise":"Elena was painting a mural.",
+    "hypothesis":"Elena painted a mural.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_003",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"bake",
+    "premise":"The chef was baking a wedding cake.",
+    "hypothesis":"The chef baked a wedding cake.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_004",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"write",
+    "premise":"The author was writing a trilogy.",
+    "hypothesis":"The author wrote a trilogy.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_005",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"knit",
+    "premise":"Grandma was knitting a scarf.",
+    "hypothesis":"Grandma knitted a scarf.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_006",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"compose",
+    "premise":"Mozart was composing a Requiem.",
+    "hypothesis":"Mozart composed a Requiem.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_007",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"draw",
+    "premise":"The architect was drawing the floor plan.",
+    "hypothesis":"The architect drew the floor plan.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_008",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"film",
+    "premise":"The director was filming a biopic.",
+    "hypothesis":"The director filmed a biopic.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_009",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"code",
+    "premise":"The developer was coding a game.",
+    "hypothesis":"The developer coded a game.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_010",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"sew",
+    "premise":"The tailor was sewing a tuxedo.",
+    "hypothesis":"The tailor sewed a tuxedo.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_011",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"sculpt",
+    "premise":"The artist was sculpting a bust.",
+    "hypothesis":"The artist sculpted a bust.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_012",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"weave",
+    "premise":"She was weaving a basket.",
+    "hypothesis":"She wove a basket.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_013",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"brew",
+    "premise":"The monk was brewing a batch of ale.",
+    "hypothesis":"The monk brewed a batch of ale.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_014",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"forge",
+    "premise":"The blacksmith was forging a sword.",
+    "hypothesis":"The blacksmith forged a sword.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_015",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"design",
+    "premise":"He was designing a logo.",
+    "hypothesis":"He designed a logo.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_016",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"fix",
+    "premise":"The mechanic was fixing the brakes.",
+    "hypothesis":"The mechanic fixed the brakes.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_017",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"fill",
+    "premise":"The boy was filling the balloon with water.",
+    "hypothesis":"The boy filled the balloon.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_018",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"clean",
+    "premise":"I was cleaning the garage.",
+    "hypothesis":"I cleaned the garage.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_019",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"repair",
+    "premise":"The technician was repairing the elevator.",
+    "hypothesis":"The technician repaired the elevator.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_020",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"empty",
+    "premise":"He was emptying the pool.",
+    "hypothesis":"He emptied the pool.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_021",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"dry",
+    "premise":"She was drying her clothes.",
+    "hypothesis":"She dried her clothes.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_022",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"wash",
+    "premise":"He was washing the car.",
+    "hypothesis":"He washed the car.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_023",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"iron",
+    "premise":"She was ironing a silk shirt.",
+    "hypothesis":"She ironed a silk shirt.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_024",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"sharpen",
+    "premise":"The butcher was sharpening his knife.",
+    "hypothesis":"The butcher sharpened his knife.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_025",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"inflate",
+    "premise":"Dad was inflating the pool float.",
+    "hypothesis":"Dad inflated the pool float.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_026",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"freeze",
+    "premise":"I was freezing the popsicles.",
+    "hypothesis":"I froze the popsicles.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_027",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"melt",
+    "premise":"The goldsmith was melting the ring.",
+    "hypothesis":"The goldsmith melted the ring.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_028",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"cure",
+    "premise":"The doctor was curing the patient.",
+    "hypothesis":"The doctor cured the patient.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_029",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"renovate",
+    "premise":"We were renovating the kitchen.",
+    "hypothesis":"We renovated the kitchen.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_030",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"demolish",
+    "premise":"The crew was demolishing the tower.",
+    "hypothesis":"The crew demolished the tower.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_031",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"eat",
+    "premise":"The dog was eating a steak.",
+    "hypothesis":"The dog ate a steak.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_032",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"drink",
+    "premise":"He was drinking a bottle of wine.",
+    "hypothesis":"He drank a bottle of wine.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_033",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"read",
+    "premise":"She was reading War and Peace.",
+    "hypothesis":"She read War and Peace.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_034",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"burn",
+    "premise":"The spy was burning the files.",
+    "hypothesis":"The spy burned the files.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_035",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"devour",
+    "premise":"The lion was devouring the carcass.",
+    "hypothesis":"The lion devoured the carcass.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_036",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"spend",
+    "premise":"He was spending his inheritance.",
+    "hypothesis":"He spent his inheritance.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_037",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"destroy",
+    "premise":"The robot was destroying the evidence.",
+    "hypothesis":"The robot destroyed the evidence.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_038",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"solve",
+    "premise":"The detective was solving the case.",
+    "hypothesis":"The detective solved the case.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_039",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Consumption",
+    "verb":"peel",
+    "premise":"She was peeling an apple.",
+    "hypothesis":"She peeled an apple.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_040",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"climb",
+    "premise":"The mountaineer was climbing Everest.",
+    "hypothesis":"The mountaineer climbed Everest.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_041",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"cross",
+    "premise":"The settlers were crossing the desert.",
+    "hypothesis":"The settlers crossed the desert.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_042",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"hike",
+    "premise":"We were hiking the Appalachian Trail.",
+    "hypothesis":"We hiked the Appalachian Trail.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_043",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"dig",
+    "premise":"The prisoner was digging a tunnel.",
+    "hypothesis":"The prisoner dug a tunnel.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_044",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"fly",
+    "premise":"The pilot was flying to London.",
+    "hypothesis":"The pilot flew to London.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_045",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"pack",
+    "premise":"I was packing my suitcase.",
+    "hypothesis":"I packed my suitcase.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_046",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"unlock",
+    "premise":"The thief was unlocking the safe.",
+    "hypothesis":"The thief unlocked the safe.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_047",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"memorize",
+    "premise":"The actor was memorizing his lines.",
+    "hypothesis":"The actor memorized his lines.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_048",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"prove",
+    "premise":"The mathematician was proving the theorem.",
+    "hypothesis":"The mathematician proved the theorem.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_049",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"translate",
+    "premise":"She was translating the novel.",
+    "hypothesis":"She translated the novel.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_050",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"learn",
+    "premise":"He was learning French.",
+    "hypothesis":"He learned French.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_051",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"construct",
+    "premise":"The crew was constructing a stage.",
+    "hypothesis":"The crew constructed a stage.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_052",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"invent",
+    "premise":"He was inventing a perpetual motion machine.",
+    "hypothesis":"He invented a perpetual motion machine.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_053",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"produce",
+    "premise":"The band was producing their new album.",
+    "hypothesis":"The band produced their new album.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_054",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"organize",
+    "premise":"She was organizing the library books.",
+    "hypothesis":"She organized the library books.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_055",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"plan",
+    "premise":"They were planning the heist.",
+    "hypothesis":"They planned the heist.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_056",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"calculate",
+    "premise":"The physicist was calculating the trajectory.",
+    "hypothesis":"The physicist calculated the trajectory.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_057",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"measure",
+    "premise":"He was measuring the room for carpet.",
+    "hypothesis":"He measured the room.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_058",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"count",
+    "premise":"The teller was counting the cash vault.",
+    "hypothesis":"The teller counted the cash vault.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_059",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"transcribe",
+    "premise":"The secretary was transcribing the meeting notes.",
+    "hypothesis":"The secretary transcribed the meeting notes.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_060",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"erase",
+    "premise":"The teacher was erasing the blackboard.",
+    "hypothesis":"The teacher erased the blackboard.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_061",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"delete",
+    "premise":"I was deleting my old emails.",
+    "hypothesis":"I deleted my old emails.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_062",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"install",
+    "premise":"He was installing the air conditioner.",
+    "hypothesis":"He installed the air conditioner.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_063",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"download",
+    "premise":"She was downloading the game.",
+    "hypothesis":"She downloaded the game.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_064",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"upload",
+    "premise":"The journalist was uploading the footage.",
+    "hypothesis":"The journalist uploaded the footage.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_065",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"print",
+    "premise":"I was printing the manuscript.",
+    "hypothesis":"I printed the manuscript.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_066",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"mail",
+    "premise":"He was mailing the invitations.",
+    "hypothesis":"He mailed the invitations.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_067",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"deliver",
+    "premise":"The driver was delivering the package.",
+    "hypothesis":"The driver delivered the package.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_068",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"wrap",
+    "premise":"Mom was wrapping the present.",
+    "hypothesis":"Mom wrapped the present.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_069",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"open",
+    "premise":"The burglar was opening the window.",
+    "hypothesis":"The burglar opened the window.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_070",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"close",
+    "premise":"The store owner was closing the shop.",
+    "hypothesis":"The store owner closed the shop.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_071",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"rescue",
+    "premise":"The lifeguard was rescuing the swimmer.",
+    "hypothesis":"The lifeguard rescued the swimmer.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_072",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"save",
+    "premise":"He was saving his game progress.",
+    "hypothesis":"He saved his game progress.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_073",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"plant",
+    "premise":"The farmer was planting the corn.",
+    "hypothesis":"The farmer planted the corn.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_074",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"harvest",
+    "premise":"We were harvesting the grapes.",
+    "hypothesis":"We harvested the grapes.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_075",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"mow",
+    "premise":"He was mowing the lawn.",
+    "hypothesis":"He mowed the lawn.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_076",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"sweep",
+    "premise":"Cinderella was sweeping the floor.",
+    "hypothesis":"Cinderella swept the floor.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_077",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"mop",
+    "premise":"The janitor was mopping the hall.",
+    "hypothesis":"The janitor mopped the hall.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_078",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"polish",
+    "premise":"The butler was polishing the silver.",
+    "hypothesis":"The butler polished the silver.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_079",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"sand",
+    "premise":"The carpenter was sanding the table.",
+    "hypothesis":"The carpenter sanded the table.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_080",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"crack",
+    "premise":"The hacker was cracking the password.",
+    "hypothesis":"The hacker cracked the password.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_081",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"cut",
+    "premise":"She was cutting the fabric for the dress.",
+    "hypothesis":"She cut the fabric for the dress.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_082",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"slice",
+    "premise":"He was slicing the bread.",
+    "hypothesis":"He sliced the bread.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_083",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"chop",
+    "premise":"The lumberjack was chopping the tree.",
+    "hypothesis":"The lumberjack chopped the tree.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_084",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"boil",
+    "premise":"I was boiling the pasta.",
+    "hypothesis":"I boiled the pasta.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_085",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"fry",
+    "premise":"The cook was frying the fish.",
+    "hypothesis":"The cook fried the fish.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_086",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"roast",
+    "premise":"She was roasting a chicken.",
+    "hypothesis":"She roasted a chicken.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_087",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"toast",
+    "premise":"He was toasting a bagel.",
+    "hypothesis":"He toasted a bagel.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_088",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"mix",
+    "premise":"The baker was mixing the dough.",
+    "hypothesis":"The baker mixed the dough.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_089",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"decorate",
+    "premise":"They were decorating the tree.",
+    "hypothesis":"They decorated the tree.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_090",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Change_of_State",
+    "verb":"furnish",
+    "premise":"She was furnishing her apartment.",
+    "hypothesis":"She furnished her apartment.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_091",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"equip",
+    "premise":"The army was equipping the soldiers.",
+    "hypothesis":"The army equipped the soldiers.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_092",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"establish",
+    "premise":"The pioneers were establishing a colony.",
+    "hypothesis":"The pioneers established a colony.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_093",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"form",
+    "premise":"The potter was forming a vase.",
+    "hypothesis":"The potter formed a vase.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_094",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"shape",
+    "premise":"He was shaping the surfboard.",
+    "hypothesis":"He shaped the surfboard.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_095",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"assemble",
+    "premise":"I was assembling the bookshelf.",
+    "hypothesis":"I assembled the bookshelf.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_096",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"gather",
+    "premise":"The detective was gathering evidence.",
+    "hypothesis":"The detective gathered evidence.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_097",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"collect",
+    "premise":"She was collecting sea shells.",
+    "hypothesis":"She collected sea shells.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_098",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Creation",
+    "verb":"pick",
+    "premise":"We were picking strawberries.",
+    "hypothesis":"We picked strawberries.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_099",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"catch",
+    "premise":"The cat was catching the mouse.",
+    "hypothesis":"The cat caught the mouse.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"C_100",
+    "group":"C_Ambiguous_Accomplishment",
+    "verb_class":"Motion_to_Goal",
+    "verb":"locate",
+    "premise":"The rescue team was locating the survivors.",
+    "hypothesis":"The rescue team located the survivors.",
+    "label":"Unknown",
+    "entailment":0
+  },
+  {
+    "id":"D_001",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"run",
+    "premise":"The athletes were running on the track.",
+    "hypothesis":"The athletes ran on the track.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_002",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"swim",
+    "premise":"The kids were swimming in the lake.",
+    "hypothesis":"The kids swam in the lake.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_003",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"walk",
+    "premise":"We were walking in the park.",
+    "hypothesis":"We walked in the park.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_004",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"push",
+    "premise":"He was pushing the broken car.",
+    "hypothesis":"He pushed the broken car.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_005",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"chat",
+    "premise":"They were chatting online.",
+    "hypothesis":"They chatted online.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_006",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"dance",
+    "premise":"She was dancing to the music.",
+    "hypothesis":"She danced to the music.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_007",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"sing",
+    "premise":"The choir was singing a hymn.",
+    "hypothesis":"The choir sang a hymn.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_008",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"laugh",
+    "premise":"The audience was laughing at the joke.",
+    "hypothesis":"The audience laughed at the joke.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_009",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"weep",
+    "premise":"The mourner was weeping.",
+    "hypothesis":"The mourner wept.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_010",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"shout",
+    "premise":"The protesters were shouting slogans.",
+    "hypothesis":"The protesters shouted slogans.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_011",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"play",
+    "premise":"The puppies were playing with a ball.",
+    "hypothesis":"The puppies played with a ball.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_012",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"wander",
+    "premise":"He was wandering the streets.",
+    "hypothesis":"He wandered the streets.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_013",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"discuss",
+    "premise":"The board was discussing the merger.",
+    "hypothesis":"The board discussed the merger.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_014",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"wait",
+    "premise":"I was waiting for the bus.",
+    "hypothesis":"I waited for the bus.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_015",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"study",
+    "premise":"She was studying for the exam.",
+    "hypothesis":"She studied for the exam.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_016",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"work",
+    "premise":"He was working in the garden.",
+    "hypothesis":"He worked in the garden.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_017",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"exercise",
+    "premise":"They were exercising in the gym.",
+    "hypothesis":"They exercised in the gym.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_018",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"browse",
+    "premise":"I was browsing the shop.",
+    "hypothesis":"I browsed the shop.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_019",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"float",
+    "premise":"The log was floating down the river.",
+    "hypothesis":"The log floated down the river.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_020",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"glide",
+    "premise":"The skater was gliding on the ice.",
+    "hypothesis":"The skater glided on the ice.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_021",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"slide",
+    "premise":"The kids were sliding down the hill.",
+    "hypothesis":"The kids slid down the hill.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_022",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"roll",
+    "premise":"The ball was rolling.",
+    "hypothesis":"The ball rolled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_023",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"snore",
+    "premise":"Grandpa was snoring.",
+    "hypothesis":"Grandpa snored.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_024",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"dream",
+    "premise":"She was dreaming.",
+    "hypothesis":"She dreamed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_025",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"meditate",
+    "premise":"He was meditating.",
+    "hypothesis":"He meditated.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_026",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"tremble",
+    "premise":"The leaf was trembling.",
+    "hypothesis":"The leaf trembled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_027",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"sweat",
+    "premise":"The runner was sweating.",
+    "hypothesis":"The runner sweated.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_028",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"bleed",
+    "premise":"The patient's wound was bleeding.",
+    "hypothesis":"The patient's wound bled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_029",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"shine",
+    "premise":"The sun was shining.",
+    "hypothesis":"The sun shone.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_030",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"vibrate",
+    "premise":"The phone was vibrating.",
+    "hypothesis":"The phone vibrated.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_031",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"hum",
+    "premise":"The fridge was humming.",
+    "hypothesis":"The fridge hummed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_032",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"roar",
+    "premise":"The engine was roaring.",
+    "hypothesis":"The engine roared.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_033",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"bark",
+    "premise":"The dog was barking.",
+    "hypothesis":"The dog barked.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_034",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"stare",
+    "premise":"She was staring at the painting.",
+    "hypothesis":"She stared at the painting.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_035",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"listen",
+    "premise":"I was listening to the radio.",
+    "hypothesis":"I listened to the radio.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_036",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"watch",
+    "premise":"We were watching the birds.",
+    "hypothesis":"We watched the birds.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_037",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"cuddle",
+    "premise":"The couple was cuddling.",
+    "hypothesis":"The couple cuddled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_038",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"fight",
+    "premise":"The cats were fighting.",
+    "hypothesis":"The cats fought.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_039",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"argue",
+    "premise":"They were arguing.",
+    "hypothesis":"They argued.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_040",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"wrestle",
+    "premise":"The boys were wrestling.",
+    "hypothesis":"The boys wrestled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_041",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"garden",
+    "premise":"She was gardening.",
+    "hypothesis":"She gardened.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_042",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"shop",
+    "premise":"He was shopping.",
+    "hypothesis":"He shopped.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_043",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"patrol",
+    "premise":"The guard was patrolling.",
+    "hypothesis":"The guard patrolled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_044",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"chase",
+    "premise":"The dog was chasing a squirrel.",
+    "hypothesis":"The dog chased a squirrel.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_045",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"jog",
+    "premise":"I was jogging.",
+    "hypothesis":"I jogged.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_046",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"march",
+    "premise":"The soldiers were marching.",
+    "hypothesis":"The soldiers marched.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_047",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"ski",
+    "premise":"She was skiing.",
+    "hypothesis":"She skied.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_048",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"surf",
+    "premise":"He was surfing.",
+    "hypothesis":"He surfed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_049",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"ride",
+    "premise":"She was riding a horse.",
+    "hypothesis":"She rode a horse.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_050",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"whistle",
+    "premise":"He was whistling.",
+    "hypothesis":"He whistled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_051",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"smile",
+    "premise":"She was smiling at the baby.",
+    "hypothesis":"She smiled at the baby.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_052",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"frown",
+    "premise":"He was frowning at the bill.",
+    "hypothesis":"He frowned at the bill.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_053",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"scream",
+    "premise":"The fans were screaming.",
+    "hypothesis":"The fans screamed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_054",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"yell",
+    "premise":"The coach was yelling instructions.",
+    "hypothesis":"The coach yelled instructions.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_055",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"whisper",
+    "premise":"They were whispering secrets.",
+    "hypothesis":"They whispered secrets.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_056",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"mumble",
+    "premise":"He was mumbling in his sleep.",
+    "hypothesis":"He mumbled in his sleep.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_057",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"talk",
+    "premise":"We were talking about politics.",
+    "hypothesis":"We talked about politics.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_058",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"speak",
+    "premise":"The orator was speaking to the crowd.",
+    "hypothesis":"The orator spoke to the crowd.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_059",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"gossip",
+    "premise":"The neighbors were gossiping.",
+    "hypothesis":"The neighbors gossiped.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_060",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"tease",
+    "premise":"He was teasing his sister.",
+    "hypothesis":"He teased his sister.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_061",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"help",
+    "premise":"I was helping him move.",
+    "hypothesis":"I helped him move.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_062",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"serve",
+    "premise":"The waiter was serving drinks.",
+    "hypothesis":"The waiter served drinks.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_063",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"rule",
+    "premise":"The king was ruling the land.",
+    "hypothesis":"The king ruled the land.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_064",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"live",
+    "premise":"He was living in Paris.",
+    "hypothesis":"He lived in Paris.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_065",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"breathe",
+    "premise":"The patient was breathing on his own.",
+    "hypothesis":"The patient breathed on his own.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_066",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"cough",
+    "premise":"She was coughing uncontrollably.",
+    "hypothesis":"She coughed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_067",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"yawn",
+    "premise":"The student was yawning.",
+    "hypothesis":"The student yawned.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_068",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"blink",
+    "premise":"He was blinking rapidly.",
+    "hypothesis":"He blinked rapidly.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_069",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"nod",
+    "premise":"She was nodding in agreement.",
+    "hypothesis":"She nodded in agreement.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_070",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"clap",
+    "premise":"The audience was clapping.",
+    "hypothesis":"The audience clapped.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_071",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"shiver",
+    "premise":"The puppy was shivering.",
+    "hypothesis":"The puppy shivered.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_072",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"twitch",
+    "premise":"His eye was twitching.",
+    "hypothesis":"His eye twitched.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_073",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"ache",
+    "premise":"My muscles were aching.",
+    "hypothesis":"My muscles ached.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_074",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"itch",
+    "premise":"The mosquito bite was itching.",
+    "hypothesis":"The mosquito bite itched.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_075",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"glow",
+    "premise":"The embers were glowing.",
+    "hypothesis":"The embers glowed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_076",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"sparkle",
+    "premise":"The diamond was sparkling.",
+    "hypothesis":"The diamond sparkled.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_077",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"fade",
+    "premise":"The music was fading.",
+    "hypothesis":"The music faded.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_078",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"rot",
+    "premise":"The fruit was rotting.",
+    "hypothesis":"The fruit rotted.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_079",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"bloom",
+    "premise":"The roses were blooming.",
+    "hypothesis":"The roses bloomed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_080",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"grow",
+    "premise":"The child was growing fast.",
+    "hypothesis":"The child grew fast.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_081",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"shrink",
+    "premise":"The wool sweater was shrinking.",
+    "hypothesis":"The wool sweater shrank.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_082",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"spin",
+    "premise":"The top was spinning.",
+    "hypothesis":"The top spun.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_083",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"rotate",
+    "premise":"The fan was rotating.",
+    "hypothesis":"The fan rotated.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_084",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"travel",
+    "premise":"They were traveling in Asia.",
+    "hypothesis":"They traveled in Asia.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_085",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"commute",
+    "premise":"He was commuting to work.",
+    "hypothesis":"He commuted to work.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_086",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"roam",
+    "premise":"The buffalo were roaming the plains.",
+    "hypothesis":"The buffalo roamed the plains.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_087",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"drift",
+    "premise":"The boat was drifting.",
+    "hypothesis":"The boat drifted.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_088",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"flow",
+    "premise":"The river was flowing.",
+    "hypothesis":"The river flowed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_089",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"rain",
+    "premise":"It was raining.",
+    "hypothesis":"It rained.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_090",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"snow",
+    "premise":"It was snowing.",
+    "hypothesis":"It snowed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_091",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"blow",
+    "premise":"The wind was blowing.",
+    "hypothesis":"The wind blew.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_092",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"graze",
+    "premise":"The cows were grazing.",
+    "hypothesis":"The cows grazed.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_093",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"hunt",
+    "premise":"The predator was hunting.",
+    "hypothesis":"The predator hunted.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_094",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"fish",
+    "premise":"We were fishing.",
+    "hypothesis":"We fished.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_095",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"cook",
+    "premise":"He was cooking all day.",
+    "hypothesis":"He cooked all day.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_096",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"smoke",
+    "premise":"The chimney was smoking.",
+    "hypothesis":"The chimney smoked.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_097",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"sip",
+    "premise":"She was sipping tea.",
+    "hypothesis":"She sipped tea.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_098",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"chew",
+    "premise":"The dog was chewing a bone.",
+    "hypothesis":"The dog chewed a bone.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_099",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"rub",
+    "premise":"He was rubbing the stain.",
+    "hypothesis":"He rubbed the stain.",
+    "label":"True",
+    "entailment":1
+  },
+  {
+    "id":"D_100",
+    "group":"D_Ambiguous_Activity",
+    "verb_class":"Activity",
+    "verb":"scratch",
+    "premise":"The cat was scratching the door.",
+    "hypothesis":"The cat scratched the door.",
+    "label":"True",
+    "entailment":1
+  }
+]
